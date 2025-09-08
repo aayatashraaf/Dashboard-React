@@ -1,0 +1,149 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.body {
+    font-family: 'Roboto', sans-serif;
+    display: grid;
+    grid-template-columns: 220px 1fr 300px;
+    grid-template-rows: auto 1fr;
+    height: 100vh;
+    color: rgb(46, 46, 46);
+    font-size: 14px;
+}
+.menu {
+    background-color: #3589be;
+    padding: 20px;
+    grid-row: 1 / span 2;
+}
+.menu ul {
+    list-style: none;
+    padding: 0;
+}
+.menu ul li {
+    margin-bottom: 15px;
+}
+.menu ul li a {
+    display: flex;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    gap: 10px;
+}
+.menu ul li a:hover {
+    opacity: 0.8;
+}
+.header {
+    grid-column: 2 / span 2;
+    display: grid;
+    grid-template-rows: auto auto;
+    gap: 15px;
+    padding: 15px;
+    border-radius: 8px;
+}
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.top-left-header {
+    display: flex;
+    gap: 8px;
+}
+.search-bar {
+  padding: 10px 300px;    
+  border-radius: 25px;     
+  border: 1px solid rgb(234, 234, 241);   
+  outline: none;            
+  font-size: 10px; 
+  background-color: rgb(234, 234, 241);  
+}
+.top-right-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.riley,
+.user-pic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.bottom-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+.bottom-left-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.hi,.name{
+    font-weight: bold;
+}
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+.btn {
+    background-color: #3589be;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 1sc;
+}
+.btn:hover {
+    opacity: 0.9;
+}
+.main {
+    gap: 20px;
+    padding: 20px;
+    background-color: rgb(234, 234, 241);
+}
+.project-section h1 {
+    margin-bottom: 15px;
+}
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 15px;
+  grid-auto-rows: auto;
+}
+.project-card {
+    background: white;
+    padding: 33px;
+    border-radius: 8px;
+    border-left: 6px solid #FFD700;
+}
+.card-icons ul {
+    display: flex;
+    gap: 20px;
+    justify-content: flex-end; 
+    list-style: none;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.right-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.sidebar-container-1,
+.sidebar-container-2 {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+.user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
